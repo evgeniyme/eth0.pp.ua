@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on YV Page</title>
+    <link>https://eth0.pp.ua/posts/</link>
+    <description>Recent content in Posts on YV Page</description>
+    <image>
+      <title>YV Page</title>
+      <url>https://eth0.pp.ua/me.jpg</url>
+      <link>https://eth0.pp.ua/me.jpg</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://eth0.pp.ua/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CV</title>
+      <link>https://eth0.pp.ua/posts/cv/</link>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://eth0.pp.ua/posts/cv/</guid>
+      <description>CV of Yevhenii Vasiutenko, DevOps engineer in Lisbon, Portugal</description>
+    </item>
+    <item>
+      <title>MSG &amp; EML Email Viewer: open email files right in the browser</title>
+      <link>https://eth0.pp.ua/posts/msg-eml-viewer/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://eth0.pp.ua/posts/msg-eml-viewer/</guid>
+      <description>A browser extension for Chrome and Firefox that opens .msg and .eml files in a built-in viewer, without uploading them anywhere.</description>
+    </item>
+  </channel>
+</rss>
