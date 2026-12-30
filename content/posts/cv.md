@@ -1,6 +1,7 @@
 ---
 title: "CV"
 date: 2026-05-01
+weight: 1
 ---
 
 # Yevhenii Vasiutenko 🇺🇦

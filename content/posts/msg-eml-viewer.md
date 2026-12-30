@@ -1,8 +1,8 @@
 ---
 title: "MSG & EML Email Viewer: open email files right in the browser"
 date: 2026-12-30
-description: "A Chrome extension that opens .msg and .eml files in a built-in viewer, without uploading them anywhere."
-summary: "A Chrome extension that opens .msg and .eml files in a built-in viewer, without uploading them anywhere."
+description: "A browser extension for Chrome and Firefox that opens .msg and .eml files in a built-in viewer, without uploading them anywhere."
+summary: "A browser extension for Chrome and Firefox that opens .msg and .eml files in a built-in viewer, without uploading them anywhere."
 ---
 
 People attach emails to Jira and ServiceDesk tickets as `.msg` or `.eml` files.
@@ -36,14 +36,15 @@ The details are in the [Privacy Policy](/msg-eml-viewer/privacy/).
 - An **Open local file** button opens emails already saved on your computer.
 - Potentially dangerous attachments are clearly marked.
 
-New versions are reviewed by Google first, so 1.0.3 may reach the store a little
+New versions are reviewed by the stores first, so 1.0.3 may reach them a little
 later than this post.
 
 ## Try it
 
 - [Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/msg-eml-email-viewer/egkhffpepjgikgehkpaoblhjdkdmnbdo)
+- [Get it on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/msg-eml-email-viewer/)
 - [Read the user guide](/msg-eml-viewer/)
 
 It's free. If it saves you some time, you can
-[buy me a coffee](https://buymeacoffee.com/thegeka) or leave a rating in the
+[buy me a coffee](https://buymeacoffee.com/thegeka) or leave a rating in either
 store.

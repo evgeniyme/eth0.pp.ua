@@ -16,14 +16,15 @@ opens them in a clean, built-in viewer — instead of dumping files you can't op
 into your Downloads folder. Everything is parsed **locally in your browser**; no
 data ever leaves your device.
 
-Works on **Chrome** (and Chromium-based browsers like Edge), across macOS,
-Windows, and Linux.
+Works on **Chrome** (and Chromium-based browsers like Edge) and **Firefox**,
+across macOS, Windows, and Linux.
 
 ![The viewer showing a parsed email](/msg-eml-viewer/viewer.png)
 
 ## Install
 
 - **Chrome / Edge:** [Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/msg-eml-email-viewer/egkhffpepjgikgehkpaoblhjdkdmnbdo)
+- **Firefox:** [Get it on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/msg-eml-email-viewer/)
 
 After installing, you'll see the **MSG & EML Viewer** icon in your browser
 toolbar.
@@ -151,6 +152,7 @@ development:
 ☕ [**Buy me a coffee**](https://buymeacoffee.com/thegeka)
 
 Leaving a rating on the [Chrome Web Store](https://chromewebstore.google.com/detail/msg-eml-email-viewer/egkhffpepjgikgehkpaoblhjdkdmnbdo)
+or on [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/msg-eml-email-viewer/)
 helps too.
 
 ## Troubleshooting
