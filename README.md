@@ -12,7 +12,7 @@
 
 [**🌐 eth0.pp.ua**](https://eth0.pp.ua) &nbsp;·&nbsp;
 [**📄 CV**](https://eth0.pp.ua/posts/cv/) &nbsp;·&nbsp;
-[**💼 LinkedIn**](https://www.linkedin.com/in/yevhenii-vasiutenko-503566202)
+[**💼 LinkedIn**](https://www.linkedin.com/in/yvasiutenko/)
 
 </div>
 
@@ -66,6 +66,7 @@ Then edit the file in `content/posts/`, commit, push — done.
 ├── archetypes/          # post templates
 ├── content/             # all the words live here
 │   └── posts/           # blog posts & CV
+├── layouts/             # local overrides of PaperMod templates
 ├── static/              # raw files served as-is (CNAME, images)
 ├── themes/PaperMod/     # the dress
 └── config.yml           # the brain

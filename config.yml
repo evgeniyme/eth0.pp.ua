@@ -19,11 +19,11 @@ minify:
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: notSite
-  description: "ExampleSite description"
+  description: "Yevhenii Vasiutenko, DevOps engineer: CV and notes"
   keywords: [Blog, Portfolio, PaperMod]
-  author: Eugen
+  author: Yevhenii Vasiutenko
   # author: ["Me", "You"] # multiple authors
-  images: ["<link or path of image for opengraph, twitter-cards>"]
+  images: ["me.jpg"] # opengraph / twitter-cards preview
   DateFormat: "January 2, 2006"
   defaultTheme: auto # dark, light
   disableThemeToggle: false
@@ -48,8 +48,7 @@ params:
     # disableHLJS: true # to disable highlight.js
     # disableFingerprinting: true
     favicon: "./favicon.ico"
-    apple_touch_icon: "<link / abs url>"
-    safari_pinned_tab: "<link / abs url>"
+    apple_touch_icon: "apple-touch-icon.png"
 
   label:
     text: "Home 🇺🇦"
@@ -80,7 +79,7 @@ params:
 
   socialIcons:
     - name: linkedin
-      url: "https://www.linkedin.com/in/yevhenii-vasiutenko-503566202"
+      url: "https://www.linkedin.com/in/yvasiutenko/"
     - name: github
       url: "https://github.com/Evgeniyme"
     - name: telegram
@@ -96,7 +95,7 @@ params:
     hiddenInSingle: true # hide on single page
 
   editPost:
-    URL: "https://github.com/<path_to_repo>/content"
+    URL: "https://github.com/evgeniyme/eth0.pp.ua/edit/main/content"
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
 

@@ -1,22 +1,19 @@
 ---
 title: "CV"
+description: "CV of Yevhenii Vasiutenko, DevOps engineer in Lisbon, Portugal"
 date: 2026-05-01
 weight: 1
 ---
 
 # Yevhenii Vasiutenko 🇺🇦
 
-_DevOps at Transporeon, a Trimble Company, Lisbon, Portugal_ <br>
+_DevOps at Transporeon, a Trimble Company, Lisbon, Portugal_
 
-[Email](mailto:thegeka@gmail.com) / [LinkedIn](https://www.linkedin.com/in/yevhenii-vasiutenko) / [GitHub](https://github.com/Evgeniyme) / [eth0.pp.ua](https://eth0.pp.ua)
-
-📞 [removed] / [removed]
+[Email](mailto:thegeka@gmail.com) / [LinkedIn](https://www.linkedin.com/in/yvasiutenko/) / [GitHub](https://github.com/Evgeniyme) / [eth0.pp.ua](https://eth0.pp.ua)
 
 ## Skills Summary
 
 _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Ocean, AWS, GCP • Linux (Debian, Ubuntu, CentOS), Windows Server, Windows 10/12, macOS, Proxmox • Hyper-V, Active Directory Services, DNS, DHCP • Spam Assassin • PowerShell, some experience in Python • UI/UX_
-
-<br>
 
 ## 👨‍💻 Experience
 
@@ -28,8 +25,6 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - Developed, improved, and maintained Bash scripts to automate data processing and transfer tasks.
 - Initiated migration from on-premises GitLab to GitHub to optimize version control and team collaboration.
 
-<br>
-
 🏢 **System Administrator (Office 365)** — Transporeon, ULM, Germany _(2021 – 2024)_
 
 - Led the successful migration of the company's infrastructure from self-hosted to cloud-based systems, including email, file hosting, and antivirus. This initiative effectively decentralized business processes, enhancing efficiency and accessibility.
@@ -38,8 +33,6 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - Developed and integrated PowerShell reports to optimize Office 365 system administration tasks, resulting in increased efficiency and proactive issue resolution.
 - Managed and maintained the Office 365 infrastructure for Transporeon, ensuring seamless operation and optimal performance.
 - Successfully integrated on-premise systems with cloud-based solutions, including connecting Linux-based mail servers with Exchange and integrating NAS with SharePoint, enhancing overall system interoperability.
-
-<br>
 
 🏢 **Help Desk Engineer / System Administrator** — Transporeon (ex Controlpay), Kyiv, Ukraine _(2018 – 2020)_
 
@@ -50,8 +43,6 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - Administered systems and tools, including GitLab, Jenkins, Jira, and Splunk.
 - Provided end-user support by resolving OS issues.
 
-<br>
-
 🏢 **System Administrator** — Dorchester Retail Group, Kyiv, Ukraine _(2017 – 2018)_
 
 - Provided support for 5 stores, office, warehouse, and online store operations.
@@ -60,8 +51,6 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - Authored technical specifications for 1C, WEB, and mobile developers.
 - Oversaw and maintained information exchange with the Dutch franchise office.
 
-<br>
-
 🏢 **System Administrator** — FIM Group Kyiv, Kyiv, Ukraine _(2012 – 2017)_
 
 - Designed and implemented distributed server infrastructure on Ubuntu and Windows Server 2003–2012 platforms.
@@ -69,16 +58,12 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - Configured backup systems and provided user support for office and remote employees.
 - Proficient with Windows Server 2003–2012, Windows XP–10, Linux Ubuntu (used as FTP and host machine for Kerio Connect & Kerio Control), Symantec Endpoint Protection, MS Exchange 2010, Hyper-V, VMware, IP telephony station Grandstream, and various CRMs including Soho.
 
-<br>
-
 ### Earlier roles
 
 - 🏢 **System Administrator** — Diva Ukraine, Kyiv _(Aug 2011 – Jan 2012)_
 - 🏢 **System Administrator** — Wild Orchidey, Kyiv _(Jan 2009 – Jun 2011)_
 - 🏢 **Support Engineer** — DataGroup, Kyiv _(Nov 2008 – Dec 2008)_
 - 🏢 **System Administrator** — Ukraine Asistans Company, Kyiv _(Jan 2007 – Nov 2008)_
-
-<br>
 
 ## 🧑‍🎓 Education
 
@@ -94,8 +79,6 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - 20410D: Installing and Configuring Windows Server® 2012
 - 6425C: Configuring and Troubleshooting Windows Server 2008 AD DS
 - ICND1 — Interconnecting Cisco Network Devices
-
-<br>
 
 ## 💬 Languages
 
