@@ -19,7 +19,7 @@ data ever leaves your device.
 Works on **Chrome** (and Chromium-based browsers like Edge), across macOS,
 Windows, and Linux.
 
-![The viewer showing a parsed email](/msg-eml-viewer/cursor.png)
+![The viewer showing a parsed email](/msg-eml-viewer/viewer.png)
 
 ## Install
 
@@ -87,7 +87,7 @@ date, body, and attachments.
 
 In the top-right corner of the viewer there are four buttons:
 
-![The viewer toolbar](/msg-eml-viewer/tools.png)
+![The viewer toolbar](/msg-eml-viewer/toolbar.png)
 
 From left to right:
 
@@ -111,7 +111,7 @@ moon. Each click cycles to the next mode:
 Your choice is remembered across sessions. Hover the button and the tooltip
 shows the current mode, e.g. *"Theme: Dark (click to change)"*.
 
-![The viewer in dark theme](/msg-eml-viewer/cloudflare.png)
+![The viewer in dark theme](/msg-eml-viewer/dark-theme.png)
 
 ### Embedded images
 
@@ -125,7 +125,7 @@ Remote images are **blocked by default** to stop tracking pixels. When an email
 contains them, a banner appears — click **Load remote images** to show them for
 that email if you trust the sender.
 
-![Remote images blocked, with the Load remote images button](/msg-eml-viewer/fedex.png)
+![Remote images blocked, with the Load remote images button](/msg-eml-viewer/remote-images.png)
 
 ## Opening files manually
 
