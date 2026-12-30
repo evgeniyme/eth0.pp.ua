@@ -2,6 +2,11 @@
 title: "MSG & EML Email Viewer"
 date: 2026-07-02
 url: "/msg-eml-viewer/"
+description: "User guide for MSG & EML Email Viewer, a browser extension that opens .msg and .eml files in a built-in viewer."
+images: ["/msg-eml-viewer/viewer.png"]
+layout: single
+outputs: [html]
+ShowPostNavLinks: false
 showtoc: true
 tocopen: true
 ShowReadingTime: false
@@ -13,8 +18,8 @@ hidemeta: true
 
 A browser extension that intercepts `.msg` and `.eml` email file downloads and
 opens them in a clean, built-in viewer — instead of dumping files you can't open
-into your Downloads folder. Everything is parsed **locally in your browser**; no
-data ever leaves your device.
+into your Downloads folder. Everything is parsed **locally in your browser**;
+your emails are never uploaded anywhere.
 
 Works on **Chrome** (and Chromium-based browsers like Edge) and **Firefox**,
 across macOS, Windows, and Linux.
@@ -77,7 +82,8 @@ wildcard:
 > **Tip:** a bare domain like `company.com` also matches its subdomains
 > (`support.company.com`), so you rarely need a leading `*.`.
 
-Settings are saved instantly and stay on this device.
+Settings are saved instantly. Starting with version 1.0.3 they stay on this
+device; earlier versions keep them in the browser's sync storage.
 
 ## Using the viewer
 
@@ -116,7 +122,7 @@ shows the current mode, e.g. *"Theme: Dark (click to change)"*.
 
 ### Embedded images
 
-Images that are part of the email file are shown in place. When an email has
+_Available from version 1.0.3._ Images that are part of the email file are shown in place. When an email has
 them, an extra **picture icon** appears first in the toolbar — click it to hide
 or show them. Your choice is remembered.
 
@@ -134,7 +140,7 @@ You don't have to rely on auto-interception:
 
 - **Right-click any link** to a `.msg`/`.eml` file and choose
   **"Open with MSG & EML Viewer"**.
-- **Open local file** — click the toolbar icon, then **Open local file**, and
+- **Open local file** (from version 1.0.3) — click the toolbar icon, then **Open local file**, and
   pick a `.msg`/`.eml` file saved on your computer.
 - **Drag and drop** a file onto the viewer, or use the file picker, to open
   emails saved on your computer.
@@ -146,7 +152,7 @@ any data. Read the full [Privacy Policy](/msg-eml-viewer/privacy/).
 
 ## Support the project
 
-This extension is free and open. If it saves you time, you can support its
+This extension is free. If it saves you time, you can support its
 development:
 
 ☕ [**Buy me a coffee**](https://buymeacoffee.com/thegeka)

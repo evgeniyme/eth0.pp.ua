@@ -13,7 +13,7 @@ _DevOps at Transporeon, a Trimble Company, Lisbon, Portugal_
 
 ## Skills Summary
 
-_Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Ocean, AWS, GCP • Linux (Debian, Ubuntu, CentOS), Windows Server, Windows 10/12, macOS, Proxmox • Hyper-V, Active Directory Services, DNS, DHCP • Spam Assassin • PowerShell, some experience in Python • UI/UX_
+_Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, DigitalOcean, AWS, GCP • Linux (Debian, Ubuntu, CentOS), Windows Server, Windows 10/11, macOS, Proxmox • Hyper-V, Active Directory Services, DNS, DHCP • SpamAssassin • PowerShell, some experience in Python • UI/UX_
 
 ## 👨‍💻 Experience
 
@@ -25,7 +25,7 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - Developed, improved, and maintained Bash scripts to automate data processing and transfer tasks.
 - Initiated migration from on-premises GitLab to GitHub to optimize version control and team collaboration.
 
-🏢 **System Administrator (Office 365)** — Transporeon, ULM, Germany _(2021 – 2024)_
+🏢 **System Administrator (Office 365)** — Transporeon, Ulm, Germany _(2021 – 2024)_
 
 - Led the successful migration of the company's infrastructure from self-hosted to cloud-based systems, including email, file hosting, and antivirus. This initiative effectively decentralized business processes, enhancing efficiency and accessibility.
 - Executed tenant-to-tenant migrations to seamlessly integrate departments, resulting in reduced license costs and improved support efficiency.
@@ -37,7 +37,7 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 🏢 **Help Desk Engineer / System Administrator** — Transporeon (ex Controlpay), Kyiv, Ukraine _(2018 – 2020)_
 
 - Integrated Active Directory with systems including Jira, NAS, Exchange, and pfSense.
-- Implemented services such as Rocket Chat, SharePoint, and SCCM.
+- Implemented services such as Rocket.Chat, SharePoint, and SCCM.
 - Developed PowerShell scripts for user account management and data export.
 - Maintained and supported various platforms: Squid proxy, Exchange, Exim, pfSense, and SpamAssassin.
 - Administered systems and tools, including GitLab, Jenkins, Jira, and Splunk.
@@ -56,7 +56,7 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - Designed and implemented distributed server infrastructure on Ubuntu and Windows Server 2003–2012 platforms.
 - Established and maintained VPN channels connecting remote offices and divisions.
 - Configured backup systems and provided user support for office and remote employees.
-- Proficient with Windows Server 2003–2012, Windows XP–10, Linux Ubuntu (used as FTP and host machine for Kerio Connect & Kerio Control), Symantec Endpoint Protection, MS Exchange 2010, Hyper-V, VMware, IP telephony station Grandstream, and various CRMs including Soho.
+- Proficient with Windows Server 2003–2012, Windows XP–10, Linux Ubuntu (used as FTP and host machine for Kerio Connect & Kerio Control), Symantec Endpoint Protection, MS Exchange 2010, Hyper-V, VMware, IP telephony station Grandstream, and various CRMs including Zoho.
 
 ### Earlier roles
 
@@ -74,7 +74,7 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, Digital Oce
 - Basics of DevOps and Kubernetes
 - Essential Google Cloud Infrastructure
 - Google Cloud Fundamentals: Core Infrastructure
-- Epam DevOps Winter 2022
+- EPAM DevOps Winter 2022
 - Azure Administrator
 - 20410D: Installing and Configuring Windows Server® 2012
 - 6425C: Configuring and Troubleshooting Windows Server 2008 AD DS

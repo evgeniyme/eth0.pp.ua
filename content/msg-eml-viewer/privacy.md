@@ -2,6 +2,8 @@
 title: "MSG & EML Email Viewer — Privacy Policy"
 date: 2026-07-02
 url: "/msg-eml-viewer/privacy/"
+description: "Privacy policy of the MSG & EML Email Viewer browser extension: emails are parsed locally, with no data collection and no analytics."
+images: ["/msg-eml-viewer/viewer.png"]
 build:
   list: never
 showtoc: true
@@ -33,7 +35,9 @@ them to disk. To do this, it:
 - Parses the email (subject, sender, recipients, date, body, attachments)
   **entirely on your device**.
 - Stores your preferences (URL patterns, on/off toggles, theme) on this device
-  using the browser's `storage.local` API. The "load remote images" choice
+  using the browser's `storage.local` API (from version 1.0.3; earlier versions
+  use the browser's sync storage, see
+  [Data retention & deletion](#data-retention--deletion)). The "load remote images" choice
   applies only to the email you are viewing and is not stored.
 
 ## Data we collect

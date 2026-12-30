@@ -60,7 +60,7 @@ params:
     enabled: true # needs to be explicitly set
     title: This page is not a Site
     subtitle: ""
-    imageUrl: "me.jpg"
+    imageUrl: "avatar.jpg"
     imageWidth: 120
     imageHeight: 120
     imageTitle: SNB!
