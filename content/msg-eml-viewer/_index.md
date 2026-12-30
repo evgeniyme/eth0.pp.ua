@@ -76,7 +76,7 @@ wildcard:
 > **Tip:** a bare domain like `company.com` also matches its subdomains
 > (`support.company.com`), so you rarely need a leading `*.`.
 
-Settings are saved instantly and synced across the browsers you're signed into.
+Settings are saved instantly and stay on this device.
 
 ## Using the viewer
 
@@ -96,7 +96,7 @@ From left to right:
    computer.
 3. **Print / Save as PDF** (printer icon) — opens your browser's print dialog.
 4. **Download original file** (down-arrow icon) — save the raw email file to
-   disk.
+   disk. Not shown for files opened from your computer.
 
 ### Switching the theme
 
@@ -113,6 +113,12 @@ shows the current mode, e.g. *"Theme: Dark (click to change)"*.
 
 ![The viewer in dark theme](/msg-eml-viewer/cloudflare.png)
 
+### Embedded images
+
+Images that are part of the email file are shown in place. When an email has
+them, an extra **picture icon** appears first in the toolbar — click it to hide
+or show them. Your choice is remembered.
+
 ### Remote images
 
 Remote images are **blocked by default** to stop tracking pixels. When an email
@@ -127,6 +133,8 @@ You don't have to rely on auto-interception:
 
 - **Right-click any link** to a `.msg`/`.eml` file and choose
   **"Open with MSG & EML Viewer"**.
+- **Open local file** — click the toolbar icon, then **Open local file**, and
+  pick a `.msg`/`.eml` file saved on your computer.
 - **Drag and drop** a file onto the viewer, or use the file picker, to open
   emails saved on your computer.
 

@@ -13,7 +13,7 @@ ShowBreadCrumbs: false
 hidemeta: true
 ---
 
-_Last updated: 2 July 2026_
+_Last updated: 30 December 2026_
 
 > **TL;DR** — Everything happens locally in your browser. The extension does
 > **not** collect, transmit, sell, or share any data. No analytics, no tracking,
@@ -27,10 +27,14 @@ them to disk. To do this, it:
 
 - Reads the download URL and, when needed, re-fetches the file using your
   existing browser session so it can be parsed.
+- Reads a file from your computer only when you pick it with **"Open local
+  file"** or in the viewer, or drop it onto the viewer. The extension cannot
+  browse your disk, and the file is not uploaded anywhere.
 - Parses the email (subject, sender, recipients, date, body, attachments)
   **entirely on your device**.
-- Stores your preferences (URL patterns, on/off toggle, theme, and per-email
-  "load remote images" choice) using the browser's local storage.
+- Stores your preferences (URL patterns, on/off toggles, theme) on this device
+  using the browser's `storage.local` API. The "load remote images" choice
+  applies only to the email you are viewing and is not stored.
 
 ## Data we collect
 
@@ -44,7 +48,9 @@ them to disk. To do this, it:
 | Advertising / tracking | ❌ None |
 | Analytics | ❌ None |
 
-Email contents, attachments, and settings never leave your browser.
+The extension never uploads email contents, attachments, or settings. The only
+network requests it makes are downloading the file you open from its original
+address and, if you allow it for an email, loading that email's remote images.
 
 ## Permissions
 
@@ -61,10 +67,23 @@ Remote images inside emails are **blocked by default** to prevent tracking
 pixels. You may opt in per email to load them; your browser then requests those
 images directly from their host, exactly as any web page would.
 
+Images embedded in the email file itself are shown without any network request.
+
 ## Data retention & deletion
 
-The only stored data is your local preferences. Removing the extension deletes
-all stored settings immediately.
+The only data stored is your local preferences. Removing the extension deletes
+all locally stored settings.
+
+Versions up to 1.0.2 kept preferences in the browser's sync storage, which your
+browser may have synchronized through your browser account. Newer versions copy
+them to local storage once and no longer write to sync storage. The old synced
+copy is not deleted automatically.
+
+## Limited Use
+
+The use of information received from Google APIs will adhere to the
+[Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq),
+including the Limited Use requirements.
 
 ## Contact
 
