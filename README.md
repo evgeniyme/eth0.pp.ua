@@ -4,7 +4,7 @@
 
 ### a tiny corner of the internet for one sysadmin from 🇺🇦
 
-[![Built with Hugo](https://img.shields.io/badge/Hugo-0.161-FF4088?logo=hugo&logoColor=white)](https://gohugo.io/)
+[![Built with Hugo](https://img.shields.io/badge/Hugo-0.173-FF4088?logo=hugo&logoColor=white)](https://gohugo.io/)
 [![Theme PaperMod](https://img.shields.io/badge/Theme-PaperMod-4A4A55?logo=github)](https://github.com/adityatelange/hugo-PaperMod)
 [![Hosted on GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?logo=github)](https://pages.github.com/)
 [![Behind Cloudflare](https://img.shields.io/badge/CDN-Cloudflare-F38020?logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)

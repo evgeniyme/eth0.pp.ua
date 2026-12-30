@@ -18,9 +18,9 @@ jobs:
 
       - uses: peaceiris/actions-hugo@v3
         with:
-          # Pinned: newer Hugo removed .Language.LanguageCode and
-          # .Language.LanguageDirection, which the vendored PaperMod still uses.
-          hugo-version: '0.161.1'
+          # Pinned to a tested version: with 'latest', a new Hugo release that
+          # removed template methods used by the vendored PaperMod broke the deploy.
+          hugo-version: '0.173.2'
           extended: true
 
       - run: hugo --minify
