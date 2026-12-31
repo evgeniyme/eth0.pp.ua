@@ -17,7 +17,9 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, DigitalOcea
 
 ## 👨‍💻 Experience
 
-🏢 **DevOps** — [Transporeon](https://www.transporeon.com), a Trimble Company _(2024 – Present)_
+🏢 **[Transporeon](https://www.transporeon.com)**, a Trimble Company — Lisbon, Portugal _(2021 – Present)_
+
+**DevOps** _(2024 – Present)_
 
 - Transitioned to a new role following closure of previous department; assumed responsibility for customer data exchange processes and secure data transfers.
 - Managed migrations between SFTP servers, ensuring minimal downtime and data integrity.
@@ -25,7 +27,7 @@ _Office 365, Exchange Online, SharePoint Online, Teams • MS Azure, DigitalOcea
 - Developed, improved, and maintained Bash scripts to automate data processing and transfer tasks.
 - Initiated migration from on-premises GitLab to GitHub to optimize version control and team collaboration.
 
-🏢 **System Administrator (Office 365)** — Transporeon, Ulm, Germany _(2021 – 2024)_
+**System Administrator (Office 365)** _(2021 – 2024)_
 
 - Led the successful migration of the company's infrastructure from self-hosted to cloud-based systems, including email, file hosting, and antivirus. This initiative effectively decentralized business processes, enhancing efficiency and accessibility.
 - Executed tenant-to-tenant migrations to seamlessly integrate departments, resulting in reduced license costs and improved support efficiency.
